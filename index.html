@@ -1,0 +1,1209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dr. Swati Sharma - Consultant Physician & Diabetologist. Expert online medical consultations for diabetes, endocrinology, and general medicine.">
+    <meta name="keywords" content="Dr. Swati Sharma, diabetologist, online doctor consultation, diabetes care, endocrinology, telemedicine, Dehradun">
+    <title>Dr. Swati Sharma - Online Medical Consultations | Physician & Diabetologist</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Calendly CSS -->
+    <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <style>
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            background: #ffffff;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .fade-in {
+            animation: fadeInUp 0.8s ease-out;
+        }
+        
+        .nav-sticky {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            transition: all 0.3s ease;
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(10px);
+        }
+        
+        .nav-scrolled {
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #0891b2 0%, #06b6d4 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #0891b2 0%, #06b6d4 100%);
+        }
+        
+        .service-card {
+            transition: all 0.3s ease;
+            background: white;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 24px rgba(8, 145, 178, 0.15);
+        }
+        
+        .stat-card {
+            background: linear-gradient(135deg, #f0fdfa 0%, #ffffff 100%);
+            border: 1px solid #ccfbf1;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, #0891b2 0%, #06b6d4 100%);
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 16px rgba(8, 145, 178, 0.3);
+        }
+        
+        .mobile-menu {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+        
+        .mobile-menu.active {
+            max-height: 400px;
+        }
+        
+        .doctor-photo {
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+        
+        .feature-icon {
+            background: linear-gradient(135deg, #e0f2fe 0%, #f0fdfa 100%);
+        }
+        
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -8px;
+            top: 8px;
+            width: 16px;
+            height: 16px;
+            background: #0891b2;
+            border-radius: 50%;
+            border: 3px solid white;
+            box-shadow: 0 0 0 3px #e0f2fe;
+        }
+        
+        .timeline-item {
+            position: relative;
+            padding-left: 32px;
+            border-left: 2px solid #e0f2fe;
+        }
+    </style>
+</head>
+<body>
+    
+    <!-- Navigation -->
+    <nav class="nav-sticky" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-3">
+                    <div class="w-12 h-12 gradient-bg rounded-full flex items-center justify-center shadow-md">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <h1 class="text-xl font-bold text-gray-800">Dr. Swati Sharma</h1>
+                        <p class="text-xs text-cyan-700 font-medium">MD, DNB</p>
+                    </div>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-sm font-medium text-gray-700 hover:text-cyan-600 transition-colors">Home</a>
+                    <a href="#about" class="text-sm font-medium text-gray-700 hover:text-cyan-600 transition-colors">About</a>
+                    <a href="#services" class="text-sm font-medium text-gray-700 hover:text-cyan-600 transition-colors">Services</a>
+                    <a href="#qualifications" class="text-sm font-medium text-gray-700 hover:text-cyan-600 transition-colors">Qualifications</a>
+                    <a href="#contact" class="text-sm font-medium text-gray-700 hover:text-cyan-600 transition-colors">Contact</a>
+                </div>
+                
+                <div class="flex items-center space-x-4">
+                    <a href="#booking" class="btn-primary text-white px-6 py-2.5 rounded-full text-sm font-semibold shadow-md">
+                        Book Appointment
+                    </a>
+                    <button id="mobile-menu-btn" class="md:hidden text-gray-700">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="mobile-menu md:hidden border-t border-gray-100">
+                <div class="py-4 space-y-3">
+                    <a href="#home" class="block text-sm font-medium text-gray-700 hover:text-cyan-600 py-2 mobile-link">Home</a>
+                    <a href="#about" class="block text-sm font-medium text-gray-700 hover:text-cyan-600 py-2 mobile-link">About</a>
+                    <a href="#services" class="block text-sm font-medium text-gray-700 hover:text-cyan-600 py-2 mobile-link">Services</a>
+                    <a href="#qualifications" class="block text-sm font-medium text-gray-700 hover:text-cyan-600 py-2 mobile-link">Qualifications</a>
+                    <a href="#contact" class="block text-sm font-medium text-gray-700 hover:text-cyan-600 py-2 mobile-link">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-24 pb-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-cyan-50/30 to-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <!-- Left Column: Text Content -->
+                <div class="space-y-6 fade-in">
+                    <div class="inline-flex items-center bg-cyan-100 text-cyan-800 px-4 py-2 rounded-full text-sm font-semibold">
+                        <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M10 2a6 6 0 00-6 6v3.586l-.707.707A1 1 0 004 14h12a1 1 0 00.707-1.707L16 11.586V8a6 6 0 00-6-6zM10 18a3 3 0 01-3-3h6a3 3 0 01-3 3z"></path>
+                        </svg>
+                        Available for Online Consultations
+                    </div>
+                    
+                    <h1 class="text-5xl md:text-6xl font-bold text-gray-900 leading-tight">
+                        Compassionate Care,<span class="gradient-text">Delivered Online</span>
+                    </h1>
+                    
+                    <p class="text-xl text-gray-600 leading-relaxed">
+                        Consultant Physician & Diabetologist with UK training, offering personalized online consultations for diabetes, endocrine disorders, infertility, and comprehensive primary care.
+                    </p>
+                    
+                    <div class="flex flex-wrap gap-4 pt-4">
+                <a href="#booking" class="btn-primary text-white px-8 py-4 rounded-full font-semibold shadow-lg flex items-center space-x-2">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                            </svg>
+                            <span>Book Consultation</span>
+                        </a>
+                        
+                    </div>
+
+                    <!-- Stats -->
+                    <div class="grid grid-cols-3 gap-6 pt-8">
+                        <div class="stat-card rounded-xl p-4 text-center">
+                            <div class="text-3xl font-bold text-cyan-700">12+</div>
+                            <div class="text-sm text-gray-600 mt-1">Years Experience</div>
+                        </div>
+                        <div class="stat-card rounded-xl p-4 text-center">
+                            <div class="text-3xl font-bold text-cyan-700">UK</div>
+                            <div class="text-sm text-gray-600 mt-1">Fellowship</div>
+                        </div>
+                        <div class="stat-card rounded-xl p-4 text-center">
+                            <div class="text-3xl font-bold text-cyan-700">1000+</div>
+                            <div class="text-sm text-gray-600 mt-1">Patients Treated</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Doctor Photo -->
+                <div class="relative fade-in">
+                    <div class="relative z-10">
+                        <img src="Dr_photo.png" alt="Dr. Swati Sharma" class="doctor-photo w-full h-auto">
+                    </div>
+                    <div class="absolute top-8 -right-8 w-72 h-72 bg-cyan-100 rounded-full blur-3xl opacity-30 -z-10"></div>
+                    <div class="absolute -bottom-8 -left-8 w-64 h-64 bg-blue-100 rounded-full blur-3xl opacity-30 -z-10"></div>
+                    
+                    <!-- Floating credential cards -->
+                    <div class="absolute top-8 -left-4 bg-white rounded-2xl shadow-xl p-4 max-w-xs hidden lg:block">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-12 h-12 gradient-bg rounded-lg flex items-center justify-center">
+                                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-gray-900">UK Certified</p>
+                                <p class="text-xs text-gray-600">St. James Hospital, Leeds</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="absolute bottom-8 -right-4 bg-white rounded-2xl shadow-xl p-4 max-w-xs hidden lg:block">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-12 h-12 bg-yellow-100 rounded-lg flex items-center justify-center">
+                                <svg class="w-6 h-6 text-yellow-600" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-gray-900">Award Winner</p>
+                                <p class="text-xs text-gray-600">8th World Diabetes Congress</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">About Dr. Sharma</h2>
+                <div class="w-24 h-1 gradient-bg mx-auto rounded-full"></div>
+                <p class="text-xl text-gray-600 mt-6 max-w-3xl mx-auto">
+                    Dedicated to providing compassionate, evidence-based medical care through convenient online consultations
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Left: Bio & Philosophy -->
+                <div class="space-y-6">
+                    <div class="bg-gradient-to-br from-cyan-50 to-blue-50 rounded-2xl p-8 border border-cyan-100">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4">Expertise & Philosophy</h3>
+                        <div class="space-y-4 text-gray-700 leading-relaxed">
+                            <p>
+                                With over 12 years of medical experience and specialized fellowship training in Diabetes & Endocrinology from St. James University Hospital, Leeds, UK, she brings international expertise to online medical consultations.
+                            </p>
+                            <p> Her approach combines evidence-based medicine with compassionate listening. She believes in empowering patients through education, preventive care, and personalized treatment plans that respect your lifestyle and values.
+                            </p>
+                            <p>
+                                Currently serving in Dehradun, she is passionate about making quality healthcare accessible through telemedicine, allowing you to receive expert medical guidance from the comfort of your home.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Special Interests -->
+                    <div class="bg-white rounded-2xl p-8 border-2 border-cyan-100 shadow-sm">
+                        <h4 class="font-semibold text-gray-900 mb-4 text-lg">Areas of Specialization</h4>
+                        <div class="grid grid-cols-1 gap-3">
+                            <div class="flex items-start space-x-3">
+                                <svg class="w-5 h-5 text-cyan-600 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                                </svg>
+                                <span class="text-gray-700">Diabetes Management & Prevention (Type 1, Type 2, Gestational)</span>
+                            </div>
+                            <div class="flex items-start space-x-3">
+                                <svg class="w-5 h-5 text-cyan-600 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                                </svg>
+                                <span class="text-gray-700">Endocrine Disorders (Thyroid, PCOS, Hormonal Imbalances)</span>
+                            </div>
+                            <div class="flex items-start space-x-3">
+                                <svg class="w-5 h-5 text-cyan-600 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                                </svg>
+                                <span class="text-gray-700">Vitamin D Deficiency & Metabolic Syndrome</span>
+                            </div>
+                            <div class="flex items-start space-x-3">
+                                <svg class="w-5 h-5 text-cyan-600 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                                </svg>
+                                <span class="text-gray-700">Preventive & Lifestyle Medicine</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Experience Timeline -->
+                <div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">Professional Journey</h3>
+                    <div class="space-y-6">
+                        <div class="timeline-item pb-6">
+                            <div class="bg-white rounded-xl p-6 shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                                <div class="flex items-start justify-between mb-2">
+                                    <h4 class="font-bold text-gray-900">Consultant Physician & Diabetologist</h4>
+                                    <span class="text-xs bg-cyan-100 text-cyan-700 px-3 py-1 rounded-full font-medium">Current</span>
+                                </div>
+                                <p class="text-sm text-cyan-600 font-medium mb-2">Private Practice in Dehradun</p>
+                                <p class="text-sm text-gray-600">April 2020 - Present</p>
+                                <p class="text-sm text-gray-500 mt-2">Providing comprehensive medical care and specialized diabetes management</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item pb-6">
+                            <div class="bg-white rounded-xl p-6 shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                                <h4 class="font-bold text-gray-900 mb-2">Fellowship in Diabetes & Endocrinology</h4>
+                                <p class="text-sm text-cyan-600 font-medium mb-2">St. James University Hospital, Leeds, UK</p>
+                                <p class="text-sm text-gray-600 mb-2"> Fellowship</p>
+                                <p class="text-sm text-gray-500">Advanced training in diabetes care and endocrine disorders at one of UK's leading teaching hospitals</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item pb-6">
+                            <div class="bg-white rounded-xl p-6 shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                                <h4 class="font-bold text-gray-900 mb-2">Consultant Physician & Diabetologist</h4>
+                                <p class="text-sm text-cyan-600 font-medium mb-2">Doon Institute of Medical Sciences, Dehradun</p>
+                                <p class="text-sm text-gray-600">2018 - 2020</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="bg-white rounded-xl p-6 shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                                <h4 class="font-bold text-gray-900 mb-2">Junior Resident (DNB Training)</h4>
+                                <p class="text-sm text-cyan-600 font-medium mb-2">Vivekananda Polyclinic, Lucknow</p>
+                                <p class="text-sm text-gray-600 mb-2">May 2015 - May 2018</p>
+                                <p class="text-sm text-gray-500">Comprehensive training including ICU/CCU, Emergency Medicine, Internal Medicine, Pediatrics, and OB/GYN</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-cyan-50/30 to-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Online Consultation Services</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Comprehensive medical care delivered through secure video consultations
+                </p>
+                <div class="w-24 h-1 gradient-bg mx-auto rounded-full mt-6"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 mb-12">
+                <!-- Diabetes Care -->
+                <div class="service-card rounded-2xl p-8 shadow-md border border-gray-100">
+                    <div class="w-16 h-16 gradient-bg rounded-xl flex items-center justify-center mb-6 shadow-lg">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Diabetes Care</h3>
+                    <p class="text-gray-600 mb-6">Comprehensive diabetes management for all types with personalized treatment plans</p>
+                    <ul class="space-y-3">
+                        <li class="flex items-start space-x-2">
+                            <svg class="w-5 h-5 text-cyan-600 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span class="text-sm text-gray-700">Type 1 & Type 2 Diabetes Management</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                            <svg class="w-5 h-5 text-cyan-600 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span class="text-sm text-gray-700">Gestational Diabetes Care</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                            <svg class="w-5 h-5 text-cyan-600 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span class="text-sm text-gray-700">Insulin Management & Adjustment</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                            <svg class="w-5 h-5 text-cyan-600 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span class="text-sm text-gray-700">Lifestyle & Dietary Counseling</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Endocrinology -->
+                <div class="service-card rounded-2xl p-8 shadow-md border border-gray-100">
+                    <div class="w-16 h-16 gradient-bg rounded-xl flex items-center justify-center mb-6 shadow-lg">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Endocrinology</h3>
+                    <p class="text-gray-600 mb-6">Expert care for hormonal disorders and metabolic conditions</p>
+                    <ul class="space-y-3">
+                        <li class="flex items-start space-x-2">
+                            <svg class="w-5 h-5 text-cyan-600 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span class="text-sm text-gray-700">Thyroid Disorders Management</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                            <svg class="w-5 h-5 text-cyan-600 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span class="text-sm text-gray-700">PCOS Treatment & Counseling</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                            <svg class="w-5 h-5 text-cyan-600 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span class="text-sm text-gray-700">Vitamin D Deficiency Treatment</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                            <svg class="w-5 h-5 text-cyan-600 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span class="text-sm text-gray-700">Hormonal Imbalance Evaluation</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- General Medicine -->
+                <div class="service-card rounded-2xl p-8 shadow-md border border-gray-100">
+                    <div class="w-16 h-16 gradient-bg rounded-xl flex items-center justify-center mb-6 shadow-lg">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">General Medicine</h3>
+                    <p class="text-gray-600 mb-6">Comprehensive primary care for acute and chronic conditions</p>
+                    <ul class="space-y-3">
+                        <li class="flex items-start space-x-2">
+                            <svg class="w-5 h-5 text-cyan-600 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span class="text-sm text-gray-700">Preventive Health Screenings</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                            <svg class="w-5 h-5 text-cyan-600 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span class="text-sm text-gray-700">Chronic Disease Management</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                            <svg class="w-5 h-5 text-cyan-600 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span class="text-sm text-gray-700">Hypertension & Cardiovascular Care</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                            <svg class="w-5 h-5 text-cyan-600 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span class="text-sm text-gray-700">Women's Health Consultations</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <!-- Conditions Treated -->
+            <div class="bg-white rounded-2xl shadow-md p-8 border border-gray-100 mb-8">
+                <h3 class="text-2xl font-bold text-gray-900 mb-6 text-center">Expertise in Treating</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="flex items-center space-x-3 p-4 rounded-xl bg-gradient-to-r from-cyan-50 to-blue-50 hover:shadow-md transition-shadow">
+                        <div class="w-2 h-2 gradient-bg rounded-full"></div>
+                        <span class="text-gray-700 text-sm font-medium">Fever</span>
+                    </div>
+                    <div class="flex items-center space-x-3 p-4 rounded-xl bg-gradient-to-r from-cyan-50 to-blue-50 hover:shadow-md transition-shadow">
+                        <div class="w-2 h-2 gradient-bg rounded-full"></div>
+                        <span class="text-gray-700 text-sm font-medium">Diabetes</span>
+                    </div>
+                    <div class="flex items-center space-x-3 p-4 rounded-xl bg-gradient-to-r from-cyan-50 to-blue-50 hover:shadow-md transition-shadow">
+                        <div class="w-2 h-2 gradient-bg rounded-full"></div>
+                        <span class="text-gray-700 text-sm font-medium">Hypertension</span>
+                    </div>
+                    <div class="flex items-center space-x-3 p-4 rounded-xl bg-gradient-to-r from-cyan-50 to-blue-50 hover:shadow-md transition-shadow">
+                        <div class="w-2 h-2 gradient-bg rounded-full"></div>
+                        <span class="text-gray-700 text-sm font-medium">Thyroid Disorders</span>
+                    </div>
+                    <div class="flex items-center space-x-3 p-4 rounded-xl bg-gradient-to-r from-cyan-50 to-blue-50 hover:shadow-md transition-shadow">
+                        <div class="w-2 h-2 gradient-bg rounded-full"></div>
+                        <span class="text-gray-700 text-sm font-medium">PCOS</span>
+                    </div>
+                    <div class="flex items-center space-x-3 p-4 rounded-xl bg-gradient-to-r from-cyan-50 to-blue-50 hover:shadow-md transition-shadow">
+                        <div class="w-2 h-2 gradient-bg rounded-full"></div>
+                        <span class="text-gray-700 text-sm font-medium">Menstrual Disorders</span>
+                    </div>
+                    <div class="flex items-center space-x-3 p-4 rounded-xl bg-gradient-to-r from-cyan-50 to-blue-50 hover:shadow-md transition-shadow">
+                        <div class="w-2 h-2 gradient-bg rounded-full"></div>
+                        <span class="text-gray-700 text-sm font-medium">Infertility</span>
+                    </div>
+                    <div class="flex items-center space-x-3 p-4 rounded-xl bg-gradient-to-r from-cyan-50 to-blue-50 hover:shadow-md transition-shadow">
+                        <div class="w-2 h-2 gradient-bg rounded-full"></div>
+                        <span class="text-gray-700 text-sm font-medium">Lung & Respiratory Disorders</span>
+                    </div>
+                    <div class="flex items-center space-x-3 p-4 rounded-xl bg-gradient-to-r from-cyan-50 to-blue-50 hover:shadow-md transition-shadow">
+                        <div class="w-2 h-2 gradient-bg rounded-full"></div>
+                        <span class="text-gray-700 text-sm font-medium">Digestive Problems</span>
+                    </div>
+                    <div class="flex items-center space-x-3 p-4 rounded-xl bg-gradient-to-r from-cyan-50 to-blue-50 hover:shadow-md transition-shadow">
+                        <div class="w-2 h-2 gradient-bg rounded-full"></div>
+                        <span class="text-gray-700 text-sm font-medium">Arthritis</span>
+                    </div>
+                    <div class="flex items-center space-x-3 p-4 rounded-xl bg-gradient-to-r from-cyan-50 to-blue-50 hover:shadow-md transition-shadow">
+                        <div class="w-2 h-2 gradient-bg rounded-full"></div>
+                        <span class="text-gray-700 text-sm font-medium">Autoimmune Disorders</span>
+                    </div>
+                    <div class="flex items-center space-x-3 p-4 rounded-xl bg-gradient-to-r from-cyan-50 to-blue-50 hover:shadow-md transition-shadow">
+                        <div class="w-2 h-2 gradient-bg rounded-full"></div>
+                        <span class="text-gray-700 text-sm font-medium">Joint & Muscle Problems</span>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <!-- Additional Expertise Grid -->
+            <div class="bg-white rounded-2xl shadow-md p-8 border border-gray-100">
+                <h3 class="text-2xl font-bold text-gray-900 mb-6 text-center">Additional Areas of Expertise</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="flex items-center space-x-3 p-4 rounded-xl bg-gradient-to-r from-cyan-50 to-blue-50 hover:shadow-md transition-shadow">
+                        <div class="w-2 h-2 gradient-bg rounded-full"></div>
+                        <span class="text-gray-700 text-sm font-medium">Metabolic Syndrome</span>
+                    </div>
+                    <div class="flex items-center space-x-3 p-4 rounded-xl bg-gradient-to-r from-cyan-50 to-blue-50 hover:shadow-md transition-shadow">
+                        <div class="w-2 h-2 gradient-bg rounded-full"></div>
+                        <span class="text-gray-700 text-sm font-medium">Lifestyle Counseling</span>
+                    </div>
+                    <div class="flex items-center space-x-3 p-4 rounded-xl bg-gradient-to-r from-cyan-50 to-blue-50 hover:shadow-md transition-shadow">
+                        <div class="w-2 h-2 gradient-bg rounded-full"></div>
+                        <span class="text-gray-700 text-sm font-medium">Obesity Management</span>
+                    </div>
+                    <div class="flex items-center space-x-3 p-4 rounded-xl bg-gradient-to-r from-cyan-50 to-blue-50 hover:shadow-md transition-shadow">
+                        <div class="w-2 h-2 gradient-bg rounded-full"></div>
+                        <span class="text-gray-700 text-sm font-medium">Nutritional Guidance</span>
+                    </div>
+                    <div class="flex items-center space-x-3 p-4 rounded-xl bg-gradient-to-r from-cyan-50 to-blue-50 hover:shadow-md transition-shadow">
+                        <div class="w-2 h-2 gradient-bg rounded-full"></div>
+                        <span class="text-gray-700 text-sm font-medium">Cardiovascular Risk Assessment</span>
+                    </div>
+                    <div class="flex items-center space-x-3 p-4 rounded-xl bg-gradient-to-r from-cyan-50 to-blue-50 hover:shadow-md transition-shadow">
+                        <div class="w-2 h-2 gradient-bg rounded-full"></div>
+                        <span class="text-gray-700 text-sm font-medium">Chronic Fatigue Evaluation</span>
+                    </div>
+                    <div class="flex items-center space-x-3 p-4 rounded-xl bg-gradient-to-r from-cyan-50 to-blue-50 hover:shadow-md transition-shadow">
+                        <div class="w-2 h-2 gradient-bg rounded-full"></div>
+                        <span class="text-gray-700 text-sm font-medium">Medication Review</span>
+                    </div>
+                    <div class="flex items-center space-x-3 p-4 rounded-xl bg-gradient-to-r from-cyan-50 to-blue-50 hover:shadow-md transition-shadow">
+                        <div class="w-2 h-2 gradient-bg rounded-full"></div>
+                        <span class="text-gray-700 text-sm font-medium">Second Opinion Consultations</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Qualifications Section -->
+    <section id="qualifications" class="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Qualifications & Achievements</h2>
+                <div class="w-24 h-1 gradient-bg mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-8">
+                <!-- Education -->
+                <div class="bg-gradient-to-br from-cyan-50 to-blue-50 rounded-2xl p-8 border border-cyan-100 shadow-sm">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="w-12 h-12 gradient-bg rounded-xl flex items-center justify-center shadow-md">
+                            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900">Education</h3>
+                    </div>
+                    <div class="space-y-5">
+                        <div class="bg-white rounded-xl p-5 shadow-sm hover:shadow-md transition-shadow">
+                            <h4 class="font-bold text-gray-900 mb-1">MD, DNB</h4>
+                            <p class="text-sm text-cyan-700 font-medium mb-1">Vivekananda Polyclinic & Institute</p>
+                            <p class="text-sm text-gray-600">Lucknow, India</p>
+                            <p class="text-xs text-gray-500 mt-2">2015 - 2018</p>
+                        </div>
+                        <div class="bg-white rounded-xl p-5 shadow-sm hover:shadow-md transition-shadow">
+                            <h4 class="font-bold text-gray-900 mb-1">MBBS</h4>
+                            <p class="text-sm text-cyan-700 font-medium mb-1">VCSG Government Medical Sciences and Research Institute</p>
+                            <p class="text-sm text-gray-600">Srinagar Garhwal, Uttarakhand</p>
+                            <p class="text-xs text-gray-500 mt-2">2008 - 2013 </p>
+                        </div>
+                        <div class="bg-white rounded-xl p-5 shadow-sm hover:shadow-md transition-shadow">
+                            <h4 class="font-bold text-gray-900 mb-1">Fellowship - Diabetes & Endocrinology</h4>
+                            <p class="text-sm text-cyan-700 font-medium mb-1">St. James University Hospital</p>
+                            <p class="text-sm text-gray-600">Leeds, United Kingdom</p>
+                            <p class="text-xs text-gray-500 mt-2"></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certifications -->
+                <div class="bg-gradient-to-br from-blue-50 to-purple-50 rounded-2xl p-8 border border-blue-100 shadow-sm">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="w-12 h-12 bg-gradient-to-br from-blue-500 to-purple-600 rounded-xl flex items-center justify-center shadow-md">
+                            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900">Certifications</h3>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-start space-x-3 bg-white rounded-xl p-4 shadow-sm hover:shadow-md transition-shadow">
+                            <svg class="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span class="text-sm text-gray-700 leading-relaxed">IDF Online Course - Diabetic Retinopathy</span>
+                        </div>
+                        <div class="flex items-start space-x-3 bg-white rounded-xl p-4 shadow-sm hover:shadow-md transition-shadow">
+                            <svg class="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span class="text-sm text-gray-700 leading-relaxed">Advanced Certificate - Diabetes & CVD Prevention (PHFI)</span>
+                        </div>
+                        <div class="flex items-start space-x-3 bg-white rounded-xl p-4 shadow-sm hover:shadow-md transition-shadow">
+                            <svg class="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span class="text-sm text-gray-700 leading-relaxed">Basic Echocardiography (GE Healthcare Institute)</span>
+                        </div>
+                        <div class="flex items-start space-x-3 bg-white rounded-xl p-4 shadow-sm hover:shadow-md transition-shadow">
+                            <svg class="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span class="text-sm text-gray-700 leading-relaxed">Gestational Diabetes Mellitus (SAFES & PHFI)</span>
+                        </div>
+                        <div class="flex items-start space-x-3 bg-white rounded-xl p-4 shadow-sm hover:shadow-md transition-shadow">
+                            <svg class="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span class="text-sm text-gray-700 leading-relaxed">NIH Stroke Scale Certification (American Academy of CME)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Achievements & Research -->
+                <div class="bg-gradient-to-br from-purple-50 to-pink-50 rounded-2xl p-8 border border-purple-100 shadow-sm">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="w-12 h-12 bg-gradient-to-br from-purple-500 to-pink-600 rounded-xl flex items-center justify-center shadow-md">
+                            <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900">Achievements</h3>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-start space-x-3 bg-white rounded-xl p-4 shadow-sm hover:shadow-md transition-shadow">
+                            <svg class="w-5 h-5 text-yellow-500 flex-shrink-0 mt-0.5 fill-current" viewBox="0 0 20 20">
+                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                            </svg>
+                            <span class="text-sm text-gray-700 leading-relaxed">First Prize - 8th World Congress of Diabetes, India</span>
+                        </div>
+                        <div class="flex items-start space-x-3 bg-white rounded-xl p-4 shadow-sm hover:shadow-md transition-shadow">
+                            <svg class="w-5 h-5 text-purple-600 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span class="text-sm text-gray-700 leading-relaxed">International Speaker - ISGE World Congress, Florence, Italy</span>
+                        </div>
+                        <div class="flex items-start space-x-3 bg-white rounded-xl p-4 shadow-sm hover:shadow-md transition-shadow">
+                            <svg class="w-5 h-5 text-purple-600 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span class="text-sm text-gray-700 leading-relaxed">Published Research - Journal of Family Medicine</span>
+                        </div>
+                        <div class="flex items-start space-x-3 bg-white rounded-xl p-4 shadow-sm hover:shadow-md transition-shadow">
+                            <svg class="w-5 h-5 text-purple-600 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span class="text-sm text-gray-700 leading-relaxed">ICMR Travel Grant Recipient</span>
+                        </div>
+                        <div class="flex items-start space-x-3 bg-white rounded-xl p-4 shadow-sm hover:shadow-md transition-shadow">
+                            <svg class="w-5 h-5 text-purple-600 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span class="text-sm text-gray-700 leading-relaxed">ISGE Fellowship & FCP Scholarship</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Research & Publications -->
+            <div class="mt-12 gradient-bg rounded-2xl p-8 text-white shadow-lg">
+                <h3 class="text-3xl font-bold mb-6">Research & Publications</h3>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h4 class="font-semibold mb-4 text-cyan-100 text-lg">Published Research</h4>
+                        <div class="bg-white/10 rounded-xl p-6 backdrop-blur-sm hover:bg-white/20 transition-all">
+                            <p class="text-white font-medium mb-2">"A Rare Case of Quadriparesis"</p>
+                            <p class="text-sm text-cyan-100 mb-3">Journal of Family Medicine and Primary Care, 2019</p>
+                            <p class="text-xs text-cyan-200 mb-4">Pandey AK, Sharma S, Upadhyay V. J Family Med Prim Care 2019;8:302-4</p>
+                            <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6396579/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-sm text-yellow-300 hover:text-yellow-200 font-medium">
+                                <span>View Publication</span>
+                                <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold mb-4 text-blue-100 text-lg">Research Focus Areas</h4>
+                        <div class="space-y-3">
+                            <div class="flex items-start space-x-3 bg-white/10 rounded-xl p-4 backdrop-blur-sm">
+                                <div class="w-2 h-2 bg-yellow-300 rounded-full mt-2"></div>
+                                <span class="text-sm">Vitamin D & Gestational Diabetes Mellitus</span>
+                            </div>
+                            <div class="flex items-start space-x-3 bg-white/10 rounded-xl p-4 backdrop-blur-sm">
+                                <div class="w-2 h-2 bg-yellow-300 rounded-full mt-2"></div>
+                                <span class="text-sm">Vitamin D Supplementation in PCOS Women</span>
+                            </div>
+                            <div class="flex items-start space-x-3 bg-white/10 rounded-xl p-4 backdrop-blur-sm">
+                                <div class="w-2 h-2 bg-yellow-300 rounded-full mt-2"></div>
+                                <span class="text-sm">Metabolic Syndrome in Type 2 Diabetes</span>
+                            </div>
+                            <div class="flex items-start space-x-3 bg-white/10 rounded-xl p-4 backdrop-blur-sm">
+                                <div class="w-2 h-2 bg-yellow-300 rounded-full mt-2"></div>
+                                <span class="text-sm">DIPSI Criteria for GDM Diagnosis</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-cyan-50/30 to-white">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Book Your Online Consultation</h2>
+                <p class="text-xl text-gray-600">
+                    Schedule a convenient video consultation at your preferred time
+                </p>
+                <div class="w-24 h-1 gradient-bg mx-auto rounded-full mt-6"></div>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-xl overflow-hidden">
+                <!-- How It Works -->
+                <div class="gradient-bg p-8 text-white">
+                    <h3 class="text-2xl font-bold mb-6">How It Works</h3>
+                    <div class="grid md:grid-cols-3 gap-6">
+                        <div class="flex items-start space-x-3">
+                            <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center flex-shrink-0 font-bold text-lg backdrop-blur-sm">1</div>
+                            <div>
+                                <h4 class="font-semibold mb-2">Select Your Time</h4>
+                                <p class="text-sm text-cyan-100">Choose a convenient appointment slot from available times below</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center flex-shrink-0 font-bold text-lg backdrop-blur-sm">2</div>
+                            <div>
+                                <h4 class="font-semibold mb-2">Get Confirmation</h4>
+                                <p class="text-sm text-cyan-100">Receive email with video call link and payment details</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center flex-shrink-0 font-bold text-lg backdrop-blur-sm">3</div>
+                            <div>
+                                <h4 class="font-semibold mb-2">Join Consultation</h4>
+                                <p class="text-sm text-cyan-100">Click the link at your appointment time to start</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Consultation Details -->
+                <div class="p-8">
+                    <div class="bg-cyan-50 border-l-4 border-cyan-600 rounded-lg p-6 mb-8">
+                        <div class="flex items-start space-x-3">
+                            <svg class="w-6 h-6 text-cyan-600 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                            <div class="flex-1">
+                                <h4 class="font-semibold text-gray-900 mb-3 text-lg">Consultation Details</h4>
+                                <div class="grid md:grid-cols-2 gap-3">
+                                    <div class="flex items-center space-x-2">
+                                        <svg class="w-5 h-5 text-cyan-600" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                                        </svg>
+                                        <span class="text-sm text-gray-700">Duration: 15 minutes per session</span>
+                                    </div>
+                                    <div class="flex items-center space-x-2">
+                                        <svg class="w-5 h-5 text-cyan-600" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                                        </svg>
+                                        <span class="text-sm text-gray-700">Platform: Google Meet (secure & private)</span>
+                                    </div>
+                                    <div class="flex items-center space-x-2">
+                                        <svg class="w-5 h-5 text-cyan-600" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                                        </svg>
+                                        <span class="text-sm text-gray-700">Prescription & medical advice provided</span>
+                                    </div>
+                                    <div class="flex items-center space-x-2">
+                                        <svg class="w-5 h-5 text-cyan-600" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                                        </svg>
+                                        <span class="text-sm text-gray-700">Follow-up appointments available</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Calendly Widget -->
+                    <div class="rounded-xl overflow-hidden shadow-lg border border-gray-200">
+                        <div 
+                            class="calendly-inline-widget" 
+                            data-url="https://calendly.com/rajrani-sharma811/30min"
+                            style="min-width:320px;height:700px;">
+                        </div>
+                    </div>
+
+                    <div class="mt-8 text-center">
+                        <p class="text-sm text-gray-600">
+                            <svg class="w-5 h-5 inline-block text-cyan-600 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+                            </svg>
+                            Your health information is kept strictly confidential
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Get In Touch</h2>
+                <p class="text-xl text-gray-600">
+                    Have questions? Send a message and I'll respond as soon as possible
+                </p>
+                <div class="w-24 h-1 gradient-bg mx-auto rounded-full mt-6"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Contact Information -->
+                <div class="space-y-6">
+                    <div class="bg-gradient-to-br from-cyan-50 to-blue-50 rounded-2xl p-8 border border-cyan-100 shadow-sm">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-6">Practice Information</h3>
+                        
+                        <div class="space-y-5">
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 feature-icon rounded-xl flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-6 h-6 text-cyan-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900 mb-1">Currently Working In</h4>
+                                    <p class="text-gray-600 text-sm">Dehradun, Uttarakhand, India</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 feature-icon rounded-xl flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-6 h-6 text-cyan-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900 mb-1">Consultation Mode</h4>
+                                    <p class="text-gray-600 text-sm">Online Video and Audio Consultations Only</p>
+                                    <p class="text-gray-500 text-xs mt-1">Available via Google Meet</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 feature-icon rounded-xl flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-6 h-6 text-cyan-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900 mb-1">Response Time</h4>
+                                    <p class="text-gray-600 text-sm">Messages answered within 24 hours</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Why Choose Online -->
+                    <div class="gradient-bg rounded-2xl p-8 text-white shadow-lg">
+                        <h3 class="text-xl font-bold mb-4">Why Choose Online Consultations?</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start space-x-3">
+                                <svg class="w-5 h-5 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                                </svg>
+                                <span class="text-sm text-cyan-50">No travel required - consult from home</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <svg class="w-5 h-5 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                                </svg>
+                                <span class="text-sm text-cyan-50">Flexible scheduling at your convenience</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <svg class="w-5 h-5 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                                </svg>
+                                <span class="text-sm text-cyan-50">Same quality of care as in-person visits</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <svg class="w-5 h-5 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                                </svg>
+                                <span class="text-sm text-cyan-50">Secure, HIPAA-compliant platform</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <svg class="w-5 h-5 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                                </svg>
+                                <span class="text-sm text-cyan-50">Digital prescriptions delivered instantly</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="bg-white rounded-2xl shadow-xl p-8 border border-gray-200">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">Send a Message</h3>
+                    
+                    <form id="contactForm" class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-2">Full Name *</label>
+                            <input
+                                type="text"
+                                name="fullName"
+                                required
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-cyan-500 focus:border-transparent transition-all duration-300"
+                                placeholder="Enter your name"
+                            />
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-2">Email Address *</label>
+                            <input
+                                type="email"
+                                name="email"
+                                required
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-cyan-500 focus:border-transparent transition-all duration-300"
+                                placeholder="your@email.com"
+                            />
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-2">Phone Number</label>
+                            <input
+                                type="tel"
+                                name="phone"
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-cyan-500 focus:border-transparent transition-all duration-300"
+                                placeholder="+91 XXXXX XXXXX"
+                            />
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-2">Message *</label>
+                            <textarea
+                                name="message"
+                                required
+                                rows="5"
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-cyan-500 focus:border-transparent transition-all duration-300 resize-none"
+                                placeholder="How can I help you today?"
+                            ></textarea>
+                        </div>
+
+                        <button
+                            type="submit"
+                            class="w-full btn-primary text-white py-4 rounded-lg font-semibold shadow-lg flex items-center justify-center space-x-2"
+                        >
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                            </svg>
+                            <span>Send Message</span>
+                        </button>
+
+                        <p class="text-xs text-gray-500 text-center">
+                            Your information is kept confidential and will only be used to respond to your inquiry
+                        </p>
+                    </form>
+
+                    <!-- Success Message (Hidden by default) -->
+                    <div id="successMessage" class="hidden text-center py-12">
+                        <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-10 h-10 text-green-600" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-2">Message Sent!</h4>
+                        <p class="text-gray-600">Thank you for reaching out. I'll respond within 24 hours.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-10 h-10 gradient-bg rounded-full flex items-center justify-center shadow-md">
+                            <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-lg">Dr. Swati Sharma</h3>
+                            <p class="text-sm text-gray-400">MD, DNB</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Providing compassionate, evidence-based medical care through secure online consultations. Specialized in diabetes, endocrinology, and preventive medicine.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold mb-4 text-lg">Quick Links</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#about" class="text-gray-400 hover:text-cyan-400 transition-colors">About Dr. Sharma</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-cyan-400 transition-colors">Services</a></li>
+                        <li><a href="#qualifications" class="text-gray-400 hover:text-cyan-400 transition-colors">Qualifications</a></li>
+                        <li><a href="#booking" class="text-gray-400 hover:text-cyan-400 transition-colors">Book Appointment</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-cyan-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold mb-4 text-lg">Professional Memberships</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li class="flex items-start space-x-2">
+                            <span class="text-cyan-400 mt-1">•</span>
+                            <span>International Society for Paediatric and Adolescent Diabetes (ISPAD)</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                            <span class="text-cyan-400 mt-1">•</span>
+                            <span>Academy of Family Physicians of India</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-8 text-center text-sm text-gray-400">
+                <p class="mb-2">© 2024 Dr. Swati Sharma. All rights reserved.</p>
+                <p class="text-xs">
+                    This website is for informational purposes only and does not constitute medical advice. 
+                    Always consult with a qualified healthcare provider for medical concerns.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Calendly Script -->
+    <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+
+    <!-- Custom JavaScript -->
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('active');
+        });
+
+        // Close mobile menu when link is clicked
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+            });
+        });
+
+        // Navbar scroll effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('nav-scrolled');
+            } else {
+                navbar.classList.remove('nav-scrolled');
+            }
+        });
+
+        // Contact Form Submission
+        const contactForm = document.getElementById('contactForm');
+        const successMessage = document.getElementById('successMessage');
+        const submitBtn = contactForm.querySelector('button[type="submit"]');
+
+        contactForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const formData = new FormData(contactForm);
+            const data = {
+                fullName: formData.get('fullName'),
+                email: formData.get('email'),
+                phone: formData.get('phone'),
+                message: formData.get('message'),
+            };
+
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<span>Sending...</span>';
+
+            try {
+                const res = await fetch('/.netlify/functions/contact', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(data),
+                });
+
+                if (!res.ok) {
+                    const err = await res.json();
+                    throw new Error(err.error || 'Something went wrong');
+                }
+
+                contactForm.classList.add('hidden');
+                successMessage.classList.remove('hidden');
+
+                setTimeout(() => {
+                    contactForm.classList.remove('hidden');
+                    successMessage.classList.add('hidden');
+                    contactForm.reset();
+                }, 5000);
+            } catch (err) {
+                alert('Failed to send message: ' + err.message);
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = '<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg><span>Send Message</span>';
+            }
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
